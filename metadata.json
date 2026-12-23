@@ -1,0 +1,6 @@
+{
+  "name": "EskwelaCloud",
+  "description": "Comprehensive school management platform with RBAC (Admin, Registrar, Teacher, Parent, Student), student attendance, grade tracking, automated report cards, registrar office, fee payment processing, library loan tracking, teacher lesson plans, parent-teacher messaging, and real-time in-app and email notifications.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
