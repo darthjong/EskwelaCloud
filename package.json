@@ -1,8 +1,22 @@
 {
-  "name": "react-example",
+  "name": "eskwelacloud",
+  "description": "EskwelaCloud — School Management System built with React, TypeScript, Vite, and Tailwind CSS.",
   "private": true,
-  "version": "0.0.0",
+  "version": "1.0.0",
   "type": "module",
+  "_comments": {
+    "note": "Standard JSON does not support // or /* */ comments; these keys safely document the setup for developers.",
+    "scripts": {
+      "dev": "Starts the Vite dev server on port 3000 (host 0.0.0.0).",
+      "build": "Outputs the static SPA bundle to dist/ (used by Cloudflare Pages).",
+      "preview": "Serves the production dist/ build locally for verification.",
+      "clean": "Removes build output directories.",
+      "lint": "Runs TypeScript type-checking without emitting files."
+    },
+    "cloudflare": "Deploy as a Vite static site: build command 'npm run build', output directory 'dist'. SPA fallback and caching live in public/_redirects and public/_headers.",
+    "esbuild": "Keep esbuild on ^0.28.0 (or ^0.27.0) to satisfy vite@8.x peerOptional requirement and avoid ERESOLVE errors during strict npm install.",
+    "persistence": "All data currently persists in browser localStorage under key 'eskwelacloud_sms_state_v1'. Email alerts are logged in the built-in Email Outbox viewer."
+  },
   "scripts": {
     "dev": "vite --port=3000 --host=0.0.0.0",
     "build": "vite build",
